@@ -24,3 +24,40 @@ distribution; you can access the list of the packets at [our site](https://githu
 The version for developers is available on our page at [github](https://github.com/Boomaga/boomaga).
 
 Address your preferences and error messages to our [Issue tracker](https://github.com/Boomaga/boomaga/issues).
+
+
+# Why you may need it?
+## Instance 1
+Think of all the times you were getting on paper something different than you expected. You may once
+have forgotten to give the number of pages in the print box, or a document from your office program
+did not fit the sheet. Boomaga makes possible previewing before actual printing to see the real way the
+final version would look like.
+
+## Instance 2
+Let’s say you wish to print out and read a few documents in peace and quiet. The conventional printout
+produces several A4 sheaves. They are awkward to read and store. Boomaga gets you one compact A5
+booklet. It is more convenient to read than the A4 format and it fits snugly into a bookshelf and takes
+much less paper.
+
+## Instance 3 (Don't try this at home)
+You have an exam to take and you feel like you are all at sea. Boomaga offers a layout of 8 pages per
+sheet (8Up) enabling you to print crib notes for your upcoming exam.
+
+> **Disclaimer**
+> The program developers give no guarantees and decline all responsibility for your failure or
+> success.
+
+#How it Works
+Boomaga is comprised of a backend for CUPS, and a graphic program for the viewing and editing of
+documents.
+
+A document printed out with Boomaga gets into CUPS. CUPS creates a PostScript file and passes it on
+to the backend. In this instance this is a backend for Boomaga. The backend seeks out an active session
+for the user who sends the document for getting printed. Via the D-Bus, it subsequently triggers the GUI
+part of Boomaga (unless it already runs) and communicates to it the name of the PostScript file. GUI
+scans the PostScript file and displays its content. Used for this purpose is the GHostScript library.
+
+#Nothing works!
+Our backend-е for CUPS uses a search for user session; it is yet to be completely debugged and may
+not work in some environments. Please, look through the error messages in CUPS logs, and send in
+discovered bugs to [Issue tracker](https://github.com/Boomaga/boomaga/issues), or contact the developers.
