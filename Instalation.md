@@ -1,0 +1,43 @@
+# Installation
+One simple solution is to install the program from the packets for your distribution kit. Access the list of packets at our site.
+
+#Prerequisites
+Should you wish to build the program from the sources, you would need header files for:
+* ghostscript
+* cups
+
+The names of packets depend on your distributive. Here are instructions for some of the popular
+distributives:
+### Ubuntu
+```
+sudo apt-get libcups2-dev libgs-dev
+```
+
+#Getting sources
+You can download sources of the latest stable version here. The home codes of the version
+being developed are always accessible at our page in github (https://github.com/Boomaga/boomaga). You can get them as follows:
+```
+git clone git://github.com/Boomaga/boomaga.git
+```
+
+We use so-called out-of-source builds. They support having different builds with different configurations simultaneously as well as easily remove the build directory if something goes wrong.
+So, create a directory in ~/boomaga, say, and cd into it. Type
+```
+cmake ..
+```
+You may use alternative paths to some of the directories. Use the following options in cmake.
+<table>
+<tr><td>Option</td><td>Default for Linux</td><td>Description</td></tr>
+<tr><td>CUPS_BACKEND_DIR</td><td>/usr/lib/cups/backend</td><td>Path to CUPS backends.</td></tr>
+<tr><td>CUPS_PPD_DIR</td><td>/usr/share/ppd/boomaga</td><td>Path to CUPS PPD files.</td></tr>
+<tr><td>DBUS_MACINE_ID_DIR</td><td>/var/lib/dbus</td><td>Path where D-Bus machine-id file is placed.</td></tr>
+<tr><td>DBUS_SERVICE_DIR</td><td>/usr/local/share/dbus-1/services</td><td>Path to <a href=http://dbus.freedesktop.org/doc/dbus-specification.html#message-bus-starting-services>D-Bus service description files</a>.</td></tr>
+</table>
+
+#Installing the printer
+Once the program has been installed, it’s time to add the virtual printer. Please note that this has to be
+done only once. You don’t have to install the printer over again when updating the program.
+
+The best solution is to use the _scripts/installPrinter.sh_ – just run it.
+
+If you wish to install the printer on your own, select "_Local Printers: Boomaga (Virtual boomaga printer)_" in the "create printer" dialogue and indicate the type, "_Generic Virtual boomaga printer_" or, if you can’t access the previous, select "_Generic PostScript printer_".
