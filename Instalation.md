@@ -1,12 +1,12 @@
 # Installation
-One simple solution is to install the program from the packets for your distribution kit. Access the list of packets at our site.
+One simple solution is to install the program from the packege for your distribution. Access the list of packeges at our site.
 
 #Prerequisites
 Should you wish to build the program from the sources, you would need header files for:
 * ghostscript
 * cups
 
-The names of packets depend on your distributive. Here are instructions for some of the popular
+The names of packeges depend on your distributive. Here are instructions for some of the popular
 distributives:
 ### Ubuntu
 ```
