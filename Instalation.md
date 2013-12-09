@@ -5,12 +5,15 @@ One simple solution is to install the program from the packege for your distribu
 Should you wish to build the program from the sources, you would need header files for:
 * ghostscript
 * cups
+* snappy
+* poppler
+* poppler-qt4
 
 The names of packeges depend on your distributive. Here are instructions for some of the popular
 distributives:
 ### Ubuntu
 ```
-sudo apt-get libcups2-dev libgs-dev
+sudo apt-get libcups2-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-qt4-dev
 ```
 
 #Getting sources
@@ -51,4 +54,4 @@ done only once. You don’t have to install the printer over again when updating
 
 The best solution is to use the _scripts/installPrinter.sh_ – just run it.
 
-If you wish to install the printer on your own, select "_Local Printers: Boomaga (Virtual boomaga printer)_" in the "create printer" dialogue and indicate the type, "_Generic Virtual boomaga printer_" or, if you can’t access the previous, select "_Generic PostScript printer_".
+If you wish to install the printer on your own, select "_Local Printers: Boomaga (Virtual boomaga printer)_" in the "create printer" dialogue and indicate the type, "_Generic Virtual boomaga printer_" or, if you can’t access the previous, select the "_build/cups/boomaga.ppd_" PPD file.
