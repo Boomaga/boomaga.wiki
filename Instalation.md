@@ -3,7 +3,7 @@ One simple solution is to install the program from the packege for your distribu
 
 #Prerequisites
 Should you wish to build the program from the sources, you would need header files for:
-* ghostscript
+* Qt4
 * cups
 * snappy
 * poppler
@@ -13,7 +13,7 @@ The names of packeges depend on your distributive. Here are instructions for som
 distributives:
 ### Ubuntu
 ```
-sudo apt-get libcups2-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-qt4-dev
+sudo apt-get libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-qt4-dev
 ```
 
 #Getting sources
@@ -52,6 +52,6 @@ make && sudo make install
 Once the program has been installed, it’s time to add the virtual printer. Please note that this has to be
 done only once. You don’t have to install the printer over again when updating the program.
 
-The best solution is to use the _scripts/installPrinter.sh_ – just run it.
+The best solution is to use the _scripts/installPrinter.sh_ from sources tree– just run it.
 
 If you wish to install the printer on your own, select "_Local Printers: Boomaga (Virtual boomaga printer)_" in the "create printer" dialogue and indicate the type, "_Generic Virtual boomaga printer_" or, if you can’t access the previous, select the "_build/cups/boomaga.ppd_" PPD file.
