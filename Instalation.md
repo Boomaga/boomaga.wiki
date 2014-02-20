@@ -7,13 +7,13 @@ Should you wish to build the program from the sources, you would need header fil
 * cups
 * snappy
 * poppler
-* poppler-qt4
+* poppler-cpp
 
 The names of packeges depend on your distributive. Here are instructions for some of the popular
 distributives:
 ### Ubuntu
 ```
-sudo apt-get libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-qt4-dev
+sudo apt-get libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-cpp-dev
 ```
 
 #Getting sources
