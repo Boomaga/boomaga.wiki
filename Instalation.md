@@ -3,7 +3,7 @@ One simple solution is to install the program from the packege for your distribu
 
 #Prerequisites
 Should you wish to build the program from the sources, you would need header files for:
-* Qt4
+* Qt4 or Qt5
 * cups
 * snappy
 * poppler
