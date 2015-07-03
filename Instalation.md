@@ -1,5 +1,5 @@
 # Installation
-One simple solution is to install the program from the packege for your distribution. Access the list of packeges at our site.
+One simple solution is to install the program from the package for your distribution. Access the list of packages at our site.
 
 #Prerequisites
 Should you wish to build the program from the sources, you would need header files for:
@@ -9,11 +9,11 @@ Should you wish to build the program from the sources, you would need header fil
 * poppler
 * poppler-cpp
 
-The names of packeges depend on your distributive. Here are instructions for some of the popular
-distributives:
+The names of packages depend on your distributions. Here are instructions for some of the popular
+distributions:
 ### Ubuntu
 ```
-sudo apt-get libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-cpp-dev
+sudo apt-get install libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-cpp-dev
 ```
 
 #Getting sources
