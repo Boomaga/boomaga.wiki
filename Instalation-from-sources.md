@@ -1,4 +1,4 @@
-# Installation
+# Installation from sources
 One simple solution is to install the program from the package for your distribution. Access the list of packages at our site.
 
 #Prerequisites
