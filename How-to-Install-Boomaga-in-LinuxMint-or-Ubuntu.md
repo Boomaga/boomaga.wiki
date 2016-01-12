@@ -1,5 +1,3 @@
-# How to Install Boomaga in LinuxMint or Ubuntu
-
 I'm a total newbie to Linux who finds Boomaga to be an indispensable utility on a Linux system. (It is a good alternative to Fineprint that I used for many years on Microsoft Windows systems.) I use Linux Mint (Cinnamon Edition) so the install instructions given here are how to install to a Linux Mint system. That said, the instructions given should still be usable for your system – you just have to use the equivalent install procedures available in your Linux distro. There is crucial information given at the end of these instructions for setting up Boomaga so you can control duplex (double-sided) or simplex (single-sided) printing with a simple mouse-click from within the Boomaga GUI window. Whatever method you use to install Boomaga please read those crucial instructions at the end of the document.
 
 ## To Install if Boomaga is Included in Your Distro's Official Repositories
