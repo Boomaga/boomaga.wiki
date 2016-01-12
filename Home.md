@@ -2,6 +2,9 @@ Welcome to the boomaga wiki!
 ## For users and packagers
 * [[About the program]]
 * [[Instalation from sources]]
+* [[How to Install Boomaga in LinuxMint or Ubuntu]] by [RadicalRadish](https://github.com/RadicalRadish)
+* [[Things To Do After Installing Boomaga]] by [RadicalRadish](https://github.com/RadicalRadish)
+
 
 ## For translators
 * [[How to translate]]
