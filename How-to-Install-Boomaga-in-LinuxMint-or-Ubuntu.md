@@ -29,5 +29,12 @@ This method is for people that want to the avoid using the terminal. Do the foll
 
 2. Now we need to install Boomaga. Click on **Menu > Administration > Software Manager**. The Software Manager window will open. In the search box type boomaga and hit the `[Enter]` key. There should now be a list of Boomaga components that can be installed. Most likely what will be shown is boomaga and boomaga:i386 If you are on a 64-bit system double-click boomaga (if you are on a 32-bit system double-click boomaga:i386). You will be taken to the install dialogue – when there click on the "Install" button and Boomaga will be installed (it takes some time to install so be patient). Once installed close the Software Manager window.
 
-Please now read the important notes.
+Please now read the [[Things To Do After Installing Boomaga]].
 
+---
+
+##One Last Point
+If you find Boomaga as useful as I do then it is likely that other Linux users would also find it useful. Tell other Linux users about Boomaga, let them know it exists. And if Boomaga is not in the official repository of your Linux distro please make a request to your distro managers to have it included.
+
+***
+By [RadicalRadish](https://github.com/RadicalRadish)
