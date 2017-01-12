@@ -6,14 +6,14 @@ Should you wish to build the program from the sources, you would need header fil
 * Qt4 or Qt5
 * cups
 * snappy
-* poppler
+* poppler (with private headers, for example _poppler/PDFDoc.h_)
 * poppler-cpp
 
 The names of packages depend on your distributions. Here are instructions for some of the popular
 distributions:
 ### Ubuntu
 ```
-sudo apt-get install libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-cpp-dev
+sudo apt-get install libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-cpp-dev libpoppler-private-dev
 ```
 
 #Getting sources
