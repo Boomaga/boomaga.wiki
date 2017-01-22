@@ -11,9 +11,49 @@ Should you wish to build the program from the sources, you would need header fil
 
 The names of packages depend on your distributions. Here are instructions for some of the popular
 distributions:
-### Ubuntu
+### Ubuntu for Qt4
 ```
-sudo apt-get install libqt4-dev libgs-dev libsnappy-dev libpoppler-dev libpoppler-cpp-dev libpoppler-private-dev
+sudo apt-get install \
+  libqt4-dev \
+  libcups2-dev \
+  libpoppler-dev \ 
+  libpoppler-cpp-dev \
+  libpoppler-private-dev \
+  libsnappy-dev
+```
+
+### Ubuntu for Qt5
+```
+sudo apt-get install \
+  qtbase5-dev \
+  qttools5-dev-tools \
+  libcups2-dev \
+  libpoppler-dev \ 
+  libpoppler-cpp-dev \
+  libpoppler-private-dev \
+  libsnappy-dev
+```
+
+### Fedora for Qt4
+```
+sudo dnf install \
+  qt-devel \
+  cups-devel \
+  poppler-devel \
+  poppler-cpp-devel \
+  snappy-devel
+```
+
+
+### Fedora for Qt5
+```
+sudo dnf install \
+  qt5-qtbase-devel \
+  qt5-qttools-devel \
+  cups-devel \
+  poppler-devel \
+  poppler-cpp-devel \
+  snappy-devel
 ```
 
 #Getting sources
