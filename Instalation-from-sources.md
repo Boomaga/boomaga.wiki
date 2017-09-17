@@ -80,6 +80,7 @@ You may use alternative paths to some of the directories. Use the following opti
 <tr><td>-DDBUS_SERVICE_DIR</td><td>/usr/local/share/dbus-1/services</td><td>Path to <a href=http://dbus.freedesktop.org/doc/dbus-specification.html#message-bus-starting-services>D-Bus service description files</a>.</td></tr>
 </table>
 _Example:_
+
 ```
 cmake -DCUPS_BACKEND_DIR=/usr/local/libexec/cups/backend -DDBUS_MACINE_ID_DIR=/var/db/dbus ..
 ```
