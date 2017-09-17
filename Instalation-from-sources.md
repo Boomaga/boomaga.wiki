@@ -56,14 +56,14 @@ sudo dnf install \
   snappy-devel
 ```
 
-#Getting sources
+# Getting sources
 You can download sources of the latest stable version here. The home codes of the version
 being developed are always accessible at our page in github (https://github.com/Boomaga/boomaga). You can get them as follows:
 ```
 git clone git://github.com/Boomaga/boomaga.git
 ```
 
-#Building and installing
+# Building and installing
 We use so-called out-of-source builds. They support having different builds with different configurations simultaneously as well as easily remove the build directory if something goes wrong.
 So, create a directory in ~/boomaga, say _build_, and cd into it. Type
 ```
@@ -88,7 +88,7 @@ For building and installing please perform the following commands:
 make && sudo make install
 ```
 
-#Installing the printer
+# Installing the printer
 Once the program has been installed, it’s time to add the virtual printer. Please note that this has to be
 done only once. You don’t have to install the printer over again when updating the program.
 
