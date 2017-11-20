@@ -1,28 +1,17 @@
 # Installation from sources
-One simple solution is to install the program from the package for your distribution. Access the list of packages at our site.
+One simple solution is to install the program from the package for your distribution. Access the list of packages at [our site](http://www.boomaga.org/download/).
 
 # Prerequisites
-Should you wish to build the program from the sources, you would need header files for:
-* Qt4 or Qt5
+Boomaga uses CMake as its build tool, and requires following libraries:
+* Qt5
 * cups
 * snappy
-* poppler (with private headers, for example _poppler/PDFDoc.h_)
 * poppler-cpp
 
 The names of packages depend on your distributions. Here are instructions for some of the popular
 distributions:
-### Ubuntu for Qt4
-```
-sudo apt-get install \
-  libqt4-dev \
-  libcups2-dev \
-  libpoppler-dev \ 
-  libpoppler-cpp-dev \
-  libpoppler-private-dev \
-  libsnappy-dev
-```
 
-### Ubuntu for Qt5
+### Ubuntu for
 ```
 sudo apt-get install \
   qtbase5-dev \
@@ -30,28 +19,15 @@ sudo apt-get install \
   libcups2-dev \
   libpoppler-dev \ 
   libpoppler-cpp-dev \
-  libpoppler-private-dev \
   libsnappy-dev
 ```
 
-### Fedora for Qt4
-```
-sudo dnf install \
-  qt-devel \
-  cups-devel \
-  poppler-devel \
-  poppler-cpp-devel \
-  snappy-devel
-```
-
-
-### Fedora for Qt5
+### Fedora
 ```
 sudo dnf install \
   qt5-qtbase-devel \
   qt5-qttools-devel \
   cups-devel \
-  poppler-devel \
   poppler-cpp-devel \
   snappy-devel
 ```
@@ -79,6 +55,7 @@ You may use alternative paths to some of the directories. Use the following opti
 <tr><td>-DDBUS_MACINE_ID_DIR</td><td>/var/lib/dbus</td><td>Path where D-Bus machine-id file is placed.</td></tr>
 <tr><td>-DDBUS_SERVICE_DIR</td><td>/usr/local/share/dbus-1/services</td><td>Path to <a href=http://dbus.freedesktop.org/doc/dbus-specification.html#message-bus-starting-services>D-Bus service description files</a>.</td></tr>
 </table>
+
 _Example:_
 
 ```
