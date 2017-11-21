@@ -17,7 +17,6 @@ sudo apt-get install \
   qtbase5-dev \
   qttools5-dev-tools \
   libcups2-dev \
-  libpoppler-dev \ 
   libpoppler-cpp-dev \
   libsnappy-dev
 ```
