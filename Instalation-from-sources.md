@@ -14,6 +14,8 @@ distributions:
 ### Ubuntu for
 ```
 sudo apt-get install \
+  build-essential \
+  cmake \
   qtbase5-dev \
   qttools5-dev-tools \
   libcups2-dev \
