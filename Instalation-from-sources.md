@@ -11,7 +11,7 @@ Boomaga uses CMake as its build tool, and requires following libraries:
 The names of packages depend on your distributions. Here are instructions for some of the popular
 distributions:
 
-### Ubuntu for
+### Ubuntu
 ```
 sudo apt-get install \
   build-essential \
@@ -31,6 +31,17 @@ sudo dnf install \
   cups-devel \
   poppler-cpp-devel \
   snappy-devel
+```
+
+### ArchLinux and Manjaro
+```
+sudo pacman -S \
+  devtools \
+  cmake \
+  qt5-tools \
+  cups \
+  snappy \
+  poppler
 ```
 
 # Getting sources
