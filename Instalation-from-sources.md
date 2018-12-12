@@ -26,6 +26,8 @@ sudo apt-get install \
 ### Fedora
 ```
 sudo dnf install \
+  git \
+  cmake \
   qt5-qtbase-devel \
   qt5-qttools-devel \
   cups-devel \
