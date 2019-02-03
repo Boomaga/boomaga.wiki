@@ -87,3 +87,8 @@ done only once. You don’t have to install the printer over again when updating
 The best solution is to use the _scripts/installPrinter.sh_ from sources tree– just run it.
 
 If you wish to install the printer on your own, select "_Local Printers: Boomaga (Virtual boomaga printer)_" in the "create printer" dialogue and indicate the type, "_Generic Virtual boomaga printer_" or, if you can’t access the previous, select the "_build/cups/boomaga.ppd_" PPD file.
+
+# Troubleshooting
+
+If you have some problems with Boomaga, see the [[Debugging page|Debugging]]. 
+
