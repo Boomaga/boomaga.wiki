@@ -32,7 +32,8 @@ sudo dnf install \
   qt5-qttools-devel \
   cups-devel \
   poppler-cpp-devel \
-  snappy-devel
+  snappy-devel \
+  selinux-policy-devel
 ```
 
 ### ArchLinux and Manjaro
