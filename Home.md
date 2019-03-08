@@ -1,6 +1,7 @@
 Welcome to the boomaga wiki!
 ## For users and packagers
 * [[About the program]]
+* [[Boomaga backed, how it works]]
 * [[Instalation from sources]]
 * [[Debugging]]
 * [[How to Install Boomaga in LinuxMint or Ubuntu]] by [RadicalRadish](https://github.com/RadicalRadish)
