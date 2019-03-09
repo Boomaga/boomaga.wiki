@@ -39,7 +39,7 @@ So we ran */usr/bin/boomaga*, but there are two problems:
 
 To solve these problems, the program runs its own executable file using DBUS. Something like:
 ```
-bus-send \
+dbus-send \
     --session \
     --type=method_call \
     --print-reply \
