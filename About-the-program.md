@@ -47,7 +47,7 @@ sheet (8Up) enabling you to print crib notes for your upcoming exam.
 > The program developers give no guarantees and decline all responsibility for your failure or
 > success.
 
-#How it Works
+# How it Works
 Boomaga is comprised of a backend for CUPS, and a graphic program for the viewing and editing of
 documents.
 
@@ -57,7 +57,7 @@ for the user who sends the document for getting printed. Via the D-Bus, it subse
 part of Boomaga (unless it already runs) and communicates to it the name of the PostScript file. GUI
 scans the PostScript file and displays its content. Used for this purpose is the GHostScript library.
 
-#Nothing works!
+# Nothing works!
 Our backend-е for CUPS uses a search for user session; it is yet to be completely debugged and may
 not work in some environments. Please, look through the error messages in CUPS logs, and send in
 discovered bugs to [Issue tracker](https://github.com/Boomaga/boomaga/issues), or contact the developers.
