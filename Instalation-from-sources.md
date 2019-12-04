@@ -101,7 +101,9 @@ Once the program has been installed, it’s time to add the virtual printer. Ple
 done only once. You don’t have to install the printer over again when updating the program.
 
 The best solution is to use the _scripts/installPrinter.sh_ from sources tree– just run it.
-
+```
+sudo ./installPrinter.sh
+```
 If you wish to install the printer on your own, select "_Local Printers: Boomaga (Virtual boomaga printer)_" in the "create printer" dialogue and indicate the type, "_Generic Virtual boomaga printer_" or, if you can’t access the previous, select the "_build/cups/boomaga.ppd_" PPD file.
 
 # Troubleshooting
