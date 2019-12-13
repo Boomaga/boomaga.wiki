@@ -1,0 +1,18 @@
+Here you can download some PDF files for tests purposes.
+
+* [Simple 1 page file](files/01-pages.pdf)
+* [Simple 2 page file](files/02-pages.pdf)
+* [Simple 3 page file](files/03-pages.pdf)
+* [Simple 4 page file](files/04-pages.pdf)
+* [Simple 5 page file](files/05-pages.pdf)
+* [Simple 6 page file](files/06-pages.pdf)
+* [Simple 7 page file](files/07-pages.pdf)
+* [Simple 8 page file](files/08-pages.pdf)
+* [Simple 9 page file](files/09-pages.pdf)
+* [Simple 10 page file](files/10-pages.pdf)
+* [Simple 11 page file](files/11-pages.pdf)
+* [Simple 12 page file](files/12-pages.pdf)
+* [Simple 13 page file](files/13-pages.pdf)
+* [Simple 14 page file](files/14-pages.pdf)
+* [Simple 15 page file](files/15-pages.pdf)
+* [Simple 16 page file](files/16-pages.pdf)
