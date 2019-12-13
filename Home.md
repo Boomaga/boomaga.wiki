@@ -6,7 +6,7 @@ Welcome to the boomaga wiki!
 * [[Debugging]]
 * [[How to Install Boomaga in LinuxMint or Ubuntu]] by [RadicalRadish](https://github.com/RadicalRadish)
 * [[Things To Do After Installing Boomaga]] by [RadicalRadish](https://github.com/RadicalRadish)
-
+* [[Test PDF files]]
 
 ## For translators
 * [[How to translate]]
