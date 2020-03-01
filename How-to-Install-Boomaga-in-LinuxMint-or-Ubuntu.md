@@ -20,16 +20,7 @@ sudo apt-get update
 #(3) To install Boomaga to the system. (Give this time it takes a while to do the install.):
 sudo apt-get install boomaga
 ```
-Boomaga is now installed. Please now read the important notes below.
-
-### Method 2 – Install via System GUI's
-This method is for people that want to the avoid using the terminal. Do the following steps:
-
-1.  First we need to add the Boomaga PPA to the system. Click on **Menu > Administration > Software Sources**. In the "Software Sources" window that opens click on the button "PPAs". Now click on the "Add a new PPA…" button. In the dialogue that opens delete any text that is already there and enter the phrase ppa:boomaga then click OK.  If an information dialogue opens read it then click OK to dismiss the dialogue. Now check that the Boomaga entries in the Software Sources window are enabled (have a cross in the box next to them). If they are not enabled, enable them (put a cross in the boxes). Now click on the button "Update the cache" (doing this will have Boomaga added to the list of software you can install from "Software Manager"). Once the cache is updated, close the Software Sources window.
-
-2. Now we need to install Boomaga. Click on **Menu > Administration > Software Manager**. The Software Manager window will open. In the search box type boomaga and hit the `[Enter]` key. There should now be a list of Boomaga components that can be installed. Most likely what will be shown is boomaga and boomaga:i386 If you are on a 64-bit system double-click boomaga (if you are on a 32-bit system double-click boomaga:i386). You will be taken to the install dialogue – when there click on the "Install" button and Boomaga will be installed (it takes some time to install so be patient). Once installed close the Software Manager window.
-
-Please now read the [[Things To Do After Installing Boomaga]].
+Boomaga is now installed. Please now read the [[Things To Do After Installing Boomaga]].
 
 ---
 
