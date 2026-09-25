@@ -7,7 +7,7 @@ Open your Software Manager (installer). Search for Boomaga. Click to install it.
 ## To Install if Boomaga it is Not Included in Your Distro's Official Repositories
 There are two methods to do the install. Both methods require adding a "PPA" (Personal Package Archive) for Boomaga to your system.
 
-### Method 1 – Install via the Terminal
+### Method 1 – Install via PPA
 This is the quickest and easiest way to install. Open a terminal and do the following steps entering the commands as shown and hitting the `[Enter]` key after each command. (As you step through this the terminal will ask for your password and for confirmation that you want to approve an action. Enter your password as requested (your password does not get displayed as you type it), remember to hit the `[Enter]` key once the password is entered. When specifically asked to confirm an action follow the instructions given by the terminal. For some actions you will be asked to press the `[Y]` key to confirm – remember to hit the `[Enter]` key after pressing `[Y]`.)
 
 ```
